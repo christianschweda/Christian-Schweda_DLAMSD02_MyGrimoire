@@ -1,0 +1,588 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA579AD030DC220A00B94DF3 /* MyGrimoireApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579ACF30DC220A00B94DF3 /* MyGrimoireApp.swift */; };
+		AA579AD230DC220A00B94DF3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AD130DC220A00B94DF3 /* ContentView.swift */; };
+		AA579AD430DC220D00B94DF3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA579AD330DC220D00B94DF3 /* Assets.xcassets */; };
+		AA579AD730DC220D00B94DF3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA579AD630DC220D00B94DF3 /* Preview Assets.xcassets */; };
+		AA579AE130DC220D00B94DF3 /* MyGrimoireTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AE030DC220D00B94DF3 /* MyGrimoireTests.swift */; };
+		AA579AEB30DC220D00B94DF3 /* MyGrimoireUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AEA30DC220D00B94DF3 /* MyGrimoireUITests.swift */; };
+		AA579AED30DC220D00B94DF3 /* MyGrimoireUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AEC30DC220D00B94DF3 /* MyGrimoireUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA579ADD30DC220D00B94DF3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA579AC430DC220A00B94DF3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA579ACB30DC220A00B94DF3;
+			remoteInfo = MyGrimoire;
+		};
+		AA579AE730DC220D00B94DF3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA579AC430DC220A00B94DF3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA579ACB30DC220A00B94DF3;
+			remoteInfo = MyGrimoire;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AA579ACC30DC220A00B94DF3 /* MyGrimoire.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyGrimoire.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA579ACF30DC220A00B94DF3 /* MyGrimoireApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyGrimoireApp.swift; sourceTree = "<group>"; };
+		AA579AD130DC220A00B94DF3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA579AD330DC220D00B94DF3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA579AD630DC220D00B94DF3 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		AA579ADC30DC220D00B94DF3 /* MyGrimoireTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyGrimoireTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA579AE030DC220D00B94DF3 /* MyGrimoireTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyGrimoireTests.swift; sourceTree = "<group>"; };
+		AA579AE630DC220D00B94DF3 /* MyGrimoireUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyGrimoireUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA579AEA30DC220D00B94DF3 /* MyGrimoireUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyGrimoireUITests.swift; sourceTree = "<group>"; };
+		AA579AEC30DC220D00B94DF3 /* MyGrimoireUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyGrimoireUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA579AC930DC220A00B94DF3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA579AD930DC220D00B94DF3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA579AE330DC220D00B94DF3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA579AC330DC220A00B94DF3 = {
+			isa = PBXGroup;
+			children = (
+				AA579ACE30DC220A00B94DF3 /* MyGrimoire */,
+				AA579ADF30DC220D00B94DF3 /* MyGrimoireTests */,
+				AA579AE930DC220D00B94DF3 /* MyGrimoireUITests */,
+				AA579ACD30DC220A00B94DF3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA579ACD30DC220A00B94DF3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA579ACC30DC220A00B94DF3 /* MyGrimoire.app */,
+				AA579ADC30DC220D00B94DF3 /* MyGrimoireTests.xctest */,
+				AA579AE630DC220D00B94DF3 /* MyGrimoireUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA579ACE30DC220A00B94DF3 /* MyGrimoire */ = {
+			isa = PBXGroup;
+			children = (
+				AA579ACF30DC220A00B94DF3 /* MyGrimoireApp.swift */,
+				AA579AD130DC220A00B94DF3 /* ContentView.swift */,
+				AA579AD330DC220D00B94DF3 /* Assets.xcassets */,
+				AA579AD530DC220D00B94DF3 /* Preview Content */,
+			);
+			path = MyGrimoire;
+			sourceTree = "<group>";
+		};
+		AA579AD530DC220D00B94DF3 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				AA579AD630DC220D00B94DF3 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		AA579ADF30DC220D00B94DF3 /* MyGrimoireTests */ = {
+			isa = PBXGroup;
+			children = (
+				AA579AE030DC220D00B94DF3 /* MyGrimoireTests.swift */,
+			);
+			path = MyGrimoireTests;
+			sourceTree = "<group>";
+		};
+		AA579AE930DC220D00B94DF3 /* MyGrimoireUITests */ = {
+			isa = PBXGroup;
+			children = (
+				AA579AEA30DC220D00B94DF3 /* MyGrimoireUITests.swift */,
+				AA579AEC30DC220D00B94DF3 /* MyGrimoireUITestsLaunchTests.swift */,
+			);
+			path = MyGrimoireUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA579ACB30DC220A00B94DF3 /* MyGrimoire */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA579AF030DC220D00B94DF3 /* Build configuration list for PBXNativeTarget "MyGrimoire" */;
+			buildPhases = (
+				AA579AC830DC220A00B94DF3 /* Sources */,
+				AA579AC930DC220A00B94DF3 /* Frameworks */,
+				AA579ACA30DC220A00B94DF3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MyGrimoire;
+			productName = MyGrimoire;
+			productReference = AA579ACC30DC220A00B94DF3 /* MyGrimoire.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA579ADB30DC220D00B94DF3 /* MyGrimoireTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA579AF330DC220D00B94DF3 /* Build configuration list for PBXNativeTarget "MyGrimoireTests" */;
+			buildPhases = (
+				AA579AD830DC220D00B94DF3 /* Sources */,
+				AA579AD930DC220D00B94DF3 /* Frameworks */,
+				AA579ADA30DC220D00B94DF3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA579ADE30DC220D00B94DF3 /* PBXTargetDependency */,
+			);
+			name = MyGrimoireTests;
+			productName = MyGrimoireTests;
+			productReference = AA579ADC30DC220D00B94DF3 /* MyGrimoireTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AA579AE530DC220D00B94DF3 /* MyGrimoireUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA579AF630DC220D00B94DF3 /* Build configuration list for PBXNativeTarget "MyGrimoireUITests" */;
+			buildPhases = (
+				AA579AE230DC220D00B94DF3 /* Sources */,
+				AA579AE330DC220D00B94DF3 /* Frameworks */,
+				AA579AE430DC220D00B94DF3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA579AE830DC220D00B94DF3 /* PBXTargetDependency */,
+			);
+			name = MyGrimoireUITests;
+			productName = MyGrimoireUITests;
+			productReference = AA579AE630DC220D00B94DF3 /* MyGrimoireUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA579AC430DC220A00B94DF3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					AA579ACB30DC220A00B94DF3 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					AA579ADB30DC220D00B94DF3 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = AA579ACB30DC220A00B94DF3;
+					};
+					AA579AE530DC220D00B94DF3 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = AA579ACB30DC220A00B94DF3;
+					};
+				};
+			};
+			buildConfigurationList = AA579AC730DC220A00B94DF3 /* Build configuration list for PBXProject "MyGrimoire" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA579AC330DC220A00B94DF3;
+			productRefGroup = AA579ACD30DC220A00B94DF3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA579ACB30DC220A00B94DF3 /* MyGrimoire */,
+				AA579ADB30DC220D00B94DF3 /* MyGrimoireTests */,
+				AA579AE530DC220D00B94DF3 /* MyGrimoireUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA579ACA30DC220A00B94DF3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA579AD730DC220D00B94DF3 /* Preview Assets.xcassets in Resources */,
+				AA579AD430DC220D00B94DF3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA579ADA30DC220D00B94DF3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA579AE430DC220D00B94DF3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA579AC830DC220A00B94DF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA579AD230DC220A00B94DF3 /* ContentView.swift in Sources */,
+				AA579AD030DC220A00B94DF3 /* MyGrimoireApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA579AD830DC220D00B94DF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA579AE130DC220D00B94DF3 /* MyGrimoireTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA579AE230DC220D00B94DF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA579AED30DC220D00B94DF3 /* MyGrimoireUITestsLaunchTests.swift in Sources */,
+				AA579AEB30DC220D00B94DF3 /* MyGrimoireUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA579ADE30DC220D00B94DF3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA579ACB30DC220A00B94DF3 /* MyGrimoire */;
+			targetProxy = AA579ADD30DC220D00B94DF3 /* PBXContainerItemProxy */;
+		};
+		AA579AE830DC220D00B94DF3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA579ACB30DC220A00B94DF3 /* MyGrimoire */;
+			targetProxy = AA579AE730DC220D00B94DF3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AA579AEE30DC220D00B94DF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA579AEF30DC220D00B94DF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA579AF130DC220D00B94DF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MyGrimoire/Preview Content\"";
+				DEVELOPMENT_TEAM = 98N43LL329;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.christian.schweda.MyGrimoire;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA579AF230DC220D00B94DF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MyGrimoire/Preview Content\"";
+				DEVELOPMENT_TEAM = 98N43LL329;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.christian.schweda.MyGrimoire;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AA579AF430DC220D00B94DF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 98N43LL329;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.christian.schweda.MyGrimoireTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyGrimoire.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyGrimoire";
+			};
+			name = Debug;
+		};
+		AA579AF530DC220D00B94DF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 98N43LL329;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.christian.schweda.MyGrimoireTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyGrimoire.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyGrimoire";
+			};
+			name = Release;
+		};
+		AA579AF730DC220D00B94DF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 98N43LL329;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.christian.schweda.MyGrimoireUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyGrimoire;
+			};
+			name = Debug;
+		};
+		AA579AF830DC220D00B94DF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 98N43LL329;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.christian.schweda.MyGrimoireUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyGrimoire;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA579AC730DC220A00B94DF3 /* Build configuration list for PBXProject "MyGrimoire" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA579AEE30DC220D00B94DF3 /* Debug */,
+				AA579AEF30DC220D00B94DF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA579AF030DC220D00B94DF3 /* Build configuration list for PBXNativeTarget "MyGrimoire" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA579AF130DC220D00B94DF3 /* Debug */,
+				AA579AF230DC220D00B94DF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA579AF330DC220D00B94DF3 /* Build configuration list for PBXNativeTarget "MyGrimoireTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA579AF430DC220D00B94DF3 /* Debug */,
+				AA579AF530DC220D00B94DF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA579AF630DC220D00B94DF3 /* Build configuration list for PBXNativeTarget "MyGrimoireUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA579AF730DC220D00B94DF3 /* Debug */,
+				AA579AF830DC220D00B94DF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA579AC430DC220A00B94DF3 /* Project object */;
+}
