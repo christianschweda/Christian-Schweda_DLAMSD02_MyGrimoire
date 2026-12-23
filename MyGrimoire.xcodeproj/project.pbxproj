@@ -11,9 +11,15 @@
 		AA579AD230DC220A00B94DF3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AD130DC220A00B94DF3 /* ContentView.swift */; };
 		AA579AD430DC220D00B94DF3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA579AD330DC220D00B94DF3 /* Assets.xcassets */; };
 		AA579AD730DC220D00B94DF3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA579AD630DC220D00B94DF3 /* Preview Assets.xcassets */; };
-		AA579AE130DC220D00B94DF3 /* MyGrimoireTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AE030DC220D00B94DF3 /* MyGrimoireTests.swift */; };
+		AA579AE130DC220D00B94DF3 /* QuestionCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AE030DC220D00B94DF3 /* QuestionCatalogTests.swift */; };
 		AA579AEB30DC220D00B94DF3 /* MyGrimoireUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AEA30DC220D00B94DF3 /* MyGrimoireUITests.swift */; };
 		AA579AED30DC220D00B94DF3 /* MyGrimoireUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AEC30DC220D00B94DF3 /* MyGrimoireUITestsLaunchTests.swift */; };
+		AA579AFE30DC27DF00B94DF3 /* MagicAttribute.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AFD30DC27DF00B94DF3 /* MagicAttribute.swift */; };
+		AA579B0030DC280100B94DF3 /* AttributeScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AFF30DC280100B94DF3 /* AttributeScore.swift */; };
+		AA579B0430DC282A00B94DF3 /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B0330DC282A00B94DF3 /* Question.swift */; };
+		AA579B0630DC284E00B94DF3 /* QuestionCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B0530DC284E00B94DF3 /* QuestionCatalog.swift */; };
+		AA579B0830DC289100B94DF3 /* Bundle+Decode.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B0730DC289100B94DF3 /* Bundle+Decode.swift */; };
+		AA579B0A30DC28C600B94DF3 /* questions.json in Resources */ = {isa = PBXBuildFile; fileRef = AA579B0930DC28C600B94DF3 /* questions.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -40,10 +46,16 @@
 		AA579AD330DC220D00B94DF3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AA579AD630DC220D00B94DF3 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		AA579ADC30DC220D00B94DF3 /* MyGrimoireTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyGrimoireTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		AA579AE030DC220D00B94DF3 /* MyGrimoireTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyGrimoireTests.swift; sourceTree = "<group>"; };
+		AA579AE030DC220D00B94DF3 /* QuestionCatalogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCatalogTests.swift; sourceTree = "<group>"; };
 		AA579AE630DC220D00B94DF3 /* MyGrimoireUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyGrimoireUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA579AEA30DC220D00B94DF3 /* MyGrimoireUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyGrimoireUITests.swift; sourceTree = "<group>"; };
 		AA579AEC30DC220D00B94DF3 /* MyGrimoireUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyGrimoireUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		AA579AFD30DC27DF00B94DF3 /* MagicAttribute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagicAttribute.swift; sourceTree = "<group>"; };
+		AA579AFF30DC280100B94DF3 /* AttributeScore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttributeScore.swift; sourceTree = "<group>"; };
+		AA579B0330DC282A00B94DF3 /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question.swift; sourceTree = "<group>"; };
+		AA579B0530DC284E00B94DF3 /* QuestionCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCatalog.swift; sourceTree = "<group>"; };
+		AA579B0730DC289100B94DF3 /* Bundle+Decode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Bundle+Decode.swift"; sourceTree = "<group>"; };
+		AA579B0930DC28C600B94DF3 /* questions.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = questions.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -94,6 +106,9 @@
 		AA579ACE30DC220A00B94DF3 /* MyGrimoire */ = {
 			isa = PBXGroup;
 			children = (
+				AA579AFC30DC276800B94DF3 /* Models */,
+				AA579AFB30DC275B00B94DF3 /* Resources */,
+				AA579AFA30DC275200B94DF3 /* Services */,
 				AA579ACF30DC220A00B94DF3 /* MyGrimoireApp.swift */,
 				AA579AD130DC220A00B94DF3 /* ContentView.swift */,
 				AA579AD330DC220D00B94DF3 /* Assets.xcassets */,
@@ -113,7 +128,7 @@
 		AA579ADF30DC220D00B94DF3 /* MyGrimoireTests */ = {
 			isa = PBXGroup;
 			children = (
-				AA579AE030DC220D00B94DF3 /* MyGrimoireTests.swift */,
+				AA579AE030DC220D00B94DF3 /* QuestionCatalogTests.swift */,
 			);
 			path = MyGrimoireTests;
 			sourceTree = "<group>";
@@ -125,6 +140,33 @@
 				AA579AEC30DC220D00B94DF3 /* MyGrimoireUITestsLaunchTests.swift */,
 			);
 			path = MyGrimoireUITests;
+			sourceTree = "<group>";
+		};
+		AA579AFA30DC275200B94DF3 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA579B0730DC289100B94DF3 /* Bundle+Decode.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA579AFB30DC275B00B94DF3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA579B0930DC28C600B94DF3 /* questions.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AA579AFC30DC276800B94DF3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA579AFD30DC27DF00B94DF3 /* MagicAttribute.swift */,
+				AA579AFF30DC280100B94DF3 /* AttributeScore.swift */,
+				AA579B0330DC282A00B94DF3 /* Question.swift */,
+				AA579B0530DC284E00B94DF3 /* QuestionCatalog.swift */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -231,6 +273,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA579B0A30DC28C600B94DF3 /* questions.json in Resources */,
 				AA579AD730DC220D00B94DF3 /* Preview Assets.xcassets in Resources */,
 				AA579AD430DC220D00B94DF3 /* Assets.xcassets in Resources */,
 			);
@@ -257,8 +300,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA579B0830DC289100B94DF3 /* Bundle+Decode.swift in Sources */,
+				AA579B0430DC282A00B94DF3 /* Question.swift in Sources */,
 				AA579AD230DC220A00B94DF3 /* ContentView.swift in Sources */,
+				AA579AFE30DC27DF00B94DF3 /* MagicAttribute.swift in Sources */,
+				AA579B0630DC284E00B94DF3 /* QuestionCatalog.swift in Sources */,
 				AA579AD030DC220A00B94DF3 /* MyGrimoireApp.swift in Sources */,
+				AA579B0030DC280100B94DF3 /* AttributeScore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -266,7 +314,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA579AE130DC220D00B94DF3 /* MyGrimoireTests.swift in Sources */,
+				AA579AE130DC220D00B94DF3 /* QuestionCatalogTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
