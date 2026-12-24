@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		AA579AD030DC220A00B94DF3 /* MyGrimoireApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579ACF30DC220A00B94DF3 /* MyGrimoireApp.swift */; };
-		AA579AD230DC220A00B94DF3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AD130DC220A00B94DF3 /* ContentView.swift */; };
 		AA579AD430DC220D00B94DF3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA579AD330DC220D00B94DF3 /* Assets.xcassets */; };
 		AA579AD730DC220D00B94DF3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA579AD630DC220D00B94DF3 /* Preview Assets.xcassets */; };
 		AA579AE130DC220D00B94DF3 /* QuestionCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579AE030DC220D00B94DF3 /* QuestionCatalogTests.swift */; };
@@ -20,6 +19,17 @@
 		AA579B0630DC284E00B94DF3 /* QuestionCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B0530DC284E00B94DF3 /* QuestionCatalog.swift */; };
 		AA579B0830DC289100B94DF3 /* Bundle+Decode.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B0730DC289100B94DF3 /* Bundle+Decode.swift */; };
 		AA579B0A30DC28C600B94DF3 /* questions.json in Resources */ = {isa = PBXBuildFile; fileRef = AA579B0930DC28C600B94DF3 /* questions.json */; };
+		AA579B0E30DD531500B94DF3 /* Answer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B0D30DD531500B94DF3 /* Answer.swift */; };
+		AA579B1030DD533500B94DF3 /* AssessmentResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B0F30DD533500B94DF3 /* AssessmentResult.swift */; };
+		AA579B1230DD536600B94DF3 /* AssessmentScorer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B1130DD536600B94DF3 /* AssessmentScorer.swift */; };
+		AA579B1430DD539000B94DF3 /* AssessmentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B1330DD539000B94DF3 /* AssessmentViewModel.swift */; };
+		AA579B1630DD53BA00B94DF3 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B1530DD53BA00B94DF3 /* RootView.swift */; };
+		AA579B1830DD53CF00B94DF3 /* IntroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B1730DD53CF00B94DF3 /* IntroView.swift */; };
+		AA579B1A30DD53F000B94DF3 /* NameInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B1930DD53F000B94DF3 /* NameInputView.swift */; };
+		AA579B1C30DD540600B94DF3 /* QuestionScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B1B30DD540600B94DF3 /* QuestionScreen.swift */; };
+		AA579B1E30DD541A00B94DF3 /* SingleChoiceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B1D30DD541A00B94DF3 /* SingleChoiceView.swift */; };
+		AA579B2030DD542E00B94DF3 /* SliderQuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B1F30DD542E00B94DF3 /* SliderQuestionView.swift */; };
+		AA579B2230DD544100B94DF3 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2130DD544100B94DF3 /* ResultView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -42,7 +52,6 @@
 /* Begin PBXFileReference section */
 		AA579ACC30DC220A00B94DF3 /* MyGrimoire.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyGrimoire.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA579ACF30DC220A00B94DF3 /* MyGrimoireApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyGrimoireApp.swift; sourceTree = "<group>"; };
-		AA579AD130DC220A00B94DF3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		AA579AD330DC220D00B94DF3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AA579AD630DC220D00B94DF3 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		AA579ADC30DC220D00B94DF3 /* MyGrimoireTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyGrimoireTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -56,6 +65,17 @@
 		AA579B0530DC284E00B94DF3 /* QuestionCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCatalog.swift; sourceTree = "<group>"; };
 		AA579B0730DC289100B94DF3 /* Bundle+Decode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Bundle+Decode.swift"; sourceTree = "<group>"; };
 		AA579B0930DC28C600B94DF3 /* questions.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = questions.json; sourceTree = "<group>"; };
+		AA579B0D30DD531500B94DF3 /* Answer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Answer.swift; sourceTree = "<group>"; };
+		AA579B0F30DD533500B94DF3 /* AssessmentResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentResult.swift; sourceTree = "<group>"; };
+		AA579B1130DD536600B94DF3 /* AssessmentScorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentScorer.swift; sourceTree = "<group>"; };
+		AA579B1330DD539000B94DF3 /* AssessmentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentViewModel.swift; sourceTree = "<group>"; };
+		AA579B1530DD53BA00B94DF3 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		AA579B1730DD53CF00B94DF3 /* IntroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroView.swift; sourceTree = "<group>"; };
+		AA579B1930DD53F000B94DF3 /* NameInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameInputView.swift; sourceTree = "<group>"; };
+		AA579B1B30DD540600B94DF3 /* QuestionScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionScreen.swift; sourceTree = "<group>"; };
+		AA579B1D30DD541A00B94DF3 /* SingleChoiceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleChoiceView.swift; sourceTree = "<group>"; };
+		AA579B1F30DD542E00B94DF3 /* SliderQuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SliderQuestionView.swift; sourceTree = "<group>"; };
+		AA579B2130DD544100B94DF3 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -106,11 +126,12 @@
 		AA579ACE30DC220A00B94DF3 /* MyGrimoire */ = {
 			isa = PBXGroup;
 			children = (
+				AA579B0C30DD52FA00B94DF3 /* Views */,
+				AA579B0B30DD52E600B94DF3 /* ViewModels */,
 				AA579AFC30DC276800B94DF3 /* Models */,
 				AA579AFB30DC275B00B94DF3 /* Resources */,
 				AA579AFA30DC275200B94DF3 /* Services */,
 				AA579ACF30DC220A00B94DF3 /* MyGrimoireApp.swift */,
-				AA579AD130DC220A00B94DF3 /* ContentView.swift */,
 				AA579AD330DC220D00B94DF3 /* Assets.xcassets */,
 				AA579AD530DC220D00B94DF3 /* Preview Content */,
 			);
@@ -146,6 +167,7 @@
 			isa = PBXGroup;
 			children = (
 				AA579B0730DC289100B94DF3 /* Bundle+Decode.swift */,
+				AA579B1130DD536600B94DF3 /* AssessmentScorer.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -165,8 +187,32 @@
 				AA579AFF30DC280100B94DF3 /* AttributeScore.swift */,
 				AA579B0330DC282A00B94DF3 /* Question.swift */,
 				AA579B0530DC284E00B94DF3 /* QuestionCatalog.swift */,
+				AA579B0D30DD531500B94DF3 /* Answer.swift */,
+				AA579B0F30DD533500B94DF3 /* AssessmentResult.swift */,
 			);
 			path = Models;
+			sourceTree = "<group>";
+		};
+		AA579B0B30DD52E600B94DF3 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				AA579B1330DD539000B94DF3 /* AssessmentViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AA579B0C30DD52FA00B94DF3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA579B1530DD53BA00B94DF3 /* RootView.swift */,
+				AA579B1730DD53CF00B94DF3 /* IntroView.swift */,
+				AA579B1930DD53F000B94DF3 /* NameInputView.swift */,
+				AA579B1B30DD540600B94DF3 /* QuestionScreen.swift */,
+				AA579B1D30DD541A00B94DF3 /* SingleChoiceView.swift */,
+				AA579B1F30DD542E00B94DF3 /* SliderQuestionView.swift */,
+				AA579B2130DD544100B94DF3 /* ResultView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -301,12 +347,22 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA579B0830DC289100B94DF3 /* Bundle+Decode.swift in Sources */,
+				AA579B1230DD536600B94DF3 /* AssessmentScorer.swift in Sources */,
+				AA579B1A30DD53F000B94DF3 /* NameInputView.swift in Sources */,
 				AA579B0430DC282A00B94DF3 /* Question.swift in Sources */,
-				AA579AD230DC220A00B94DF3 /* ContentView.swift in Sources */,
+				AA579B1030DD533500B94DF3 /* AssessmentResult.swift in Sources */,
+				AA579B1830DD53CF00B94DF3 /* IntroView.swift in Sources */,
+				AA579B1C30DD540600B94DF3 /* QuestionScreen.swift in Sources */,
 				AA579AFE30DC27DF00B94DF3 /* MagicAttribute.swift in Sources */,
+				AA579B1E30DD541A00B94DF3 /* SingleChoiceView.swift in Sources */,
 				AA579B0630DC284E00B94DF3 /* QuestionCatalog.swift in Sources */,
+				AA579B2230DD544100B94DF3 /* ResultView.swift in Sources */,
 				AA579AD030DC220A00B94DF3 /* MyGrimoireApp.swift in Sources */,
+				AA579B1630DD53BA00B94DF3 /* RootView.swift in Sources */,
+				AA579B2030DD542E00B94DF3 /* SliderQuestionView.swift in Sources */,
 				AA579B0030DC280100B94DF3 /* AttributeScore.swift in Sources */,
+				AA579B0E30DD531500B94DF3 /* Answer.swift in Sources */,
+				AA579B1430DD539000B94DF3 /* AssessmentViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

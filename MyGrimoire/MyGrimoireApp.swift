@@ -1,17 +1,13 @@
-//
-//  MyGrimoireApp.swift
-//  MyGrimoire
-//
-//  Created by Christian Schweda on 23.12.26.
-//
-
 import SwiftUI
 
 @main
 struct MyGrimoireApp: App {
+    @StateObject private var viewModel = AssessmentViewModel()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
+                .environmentObject(viewModel)
         }
     }
 }
