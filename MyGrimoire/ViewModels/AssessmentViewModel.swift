@@ -3,7 +3,7 @@ import Foundation
 /// Steuert den Ablauf der Grimoire-Zeremonie.
 final class AssessmentViewModel: ObservableObject {
 
-    enum Phase: Equatable {
+    enum Phase: Hashable {
         case intro
         case name
         case question(index: Int)
@@ -63,6 +63,12 @@ final class AssessmentViewModel: ObservableObject {
         guard let index = currentIndex else { return "" }
         return "Frage \(index + 1) von \(questions.count)"
     }
+    
+    /// Fortschritt zwischen 0.0 und 1.0 für den Fortschrittsbalken.
+    var progress: Double {
+        guard let index = currentIndex, !questions.isEmpty else { return 0 }
+        return Double(index + 1) / Double(questions.count)
+    }
 
     var canContinue: Bool {
         guard let question = currentQuestion else { return false }
@@ -86,6 +92,17 @@ final class AssessmentViewModel: ObservableObject {
 
     func startCeremony() {
         phase = .name
+    }
+    
+    func goBack() {
+        switch phase {
+        case .name:
+            phase = .intro
+        case .question(let index):
+            phase = index > 0 ? .question(index: index - 1) : .name
+        case .intro, .result:
+            break
+        }
     }
 
     func confirmName() {

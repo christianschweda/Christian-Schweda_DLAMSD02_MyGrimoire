@@ -8,18 +8,28 @@ struct RootView: View {
             Text(message)
                 .padding()
         } else {
-            switch viewModel.phase {
-            case .intro:
-                IntroView()
-            case .name:
-                NameInputView()
-            case .question:
-                if let question = viewModel.currentQuestion {
-                    QuestionScreen(question: question)
-                }
-            case .result:
-                ResultView()
+            ZStack {
+                currentScreen
+                    .id(viewModel.phase)
+                    .transition(.opacity)
             }
+            .animation(.easeInOut(duration: 0.25), value: viewModel.phase)
+        }
+    }
+
+    @ViewBuilder
+    private var currentScreen: some View {
+        switch viewModel.phase {
+        case .intro:
+            IntroView()
+        case .name:
+            NameInputView()
+        case .question:
+            if let question = viewModel.currentQuestion {
+                QuestionScreen(question: question)
+            }
+        case .result:
+            ResultView()
         }
     }
 }

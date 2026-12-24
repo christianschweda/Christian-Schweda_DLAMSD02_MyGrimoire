@@ -6,6 +6,15 @@ struct NameInputView: View {
 
     var body: some View {
         VStack(spacing: 24) {
+            HStack {
+                Button {
+                    viewModel.goBack()
+                } label: {
+                    Label("Zurück", systemImage: "chevron.left")
+                }
+                Spacer()
+            }
+
             Spacer()
 
             Text("Wie heißt du?")

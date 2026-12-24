@@ -30,6 +30,7 @@
 		AA579B1E30DD541A00B94DF3 /* SingleChoiceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B1D30DD541A00B94DF3 /* SingleChoiceView.swift */; };
 		AA579B2030DD542E00B94DF3 /* SliderQuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B1F30DD542E00B94DF3 /* SliderQuestionView.swift */; };
 		AA579B2230DD544100B94DF3 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2130DD544100B94DF3 /* ResultView.swift */; };
+		AA579B2430DD64A300B94DF3 /* AssessmentViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2330DD64A300B94DF3 /* AssessmentViewModelTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -76,6 +77,7 @@
 		AA579B1D30DD541A00B94DF3 /* SingleChoiceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleChoiceView.swift; sourceTree = "<group>"; };
 		AA579B1F30DD542E00B94DF3 /* SliderQuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SliderQuestionView.swift; sourceTree = "<group>"; };
 		AA579B2130DD544100B94DF3 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		AA579B2330DD64A300B94DF3 /* AssessmentViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentViewModelTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -150,6 +152,7 @@
 			isa = PBXGroup;
 			children = (
 				AA579AE030DC220D00B94DF3 /* QuestionCatalogTests.swift */,
+				AA579B2330DD64A300B94DF3 /* AssessmentViewModelTests.swift */,
 			);
 			path = MyGrimoireTests;
 			sourceTree = "<group>";
@@ -370,6 +373,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA579B2430DD64A300B94DF3 /* AssessmentViewModelTests.swift in Sources */,
 				AA579AE130DC220D00B94DF3 /* QuestionCatalogTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
