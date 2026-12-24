@@ -20,11 +20,23 @@ struct ResultView: View {
                 Text(result.mainAttribute.traits)
                     .foregroundColor(.secondary)
 
+                Text("Nebenattribut: \(result.secondaryAttribute.displayName)")
+                    .font(.subheadline)
+
+                VStack(spacing: 4) {
+                    Label(result.cloverType.title, systemImage: "leaf.fill")
+                        .font(.headline)
+                    Text(result.cloverType.description)
+                        .font(.footnote)
+                        .foregroundColor(.secondary)
+                        .multilineTextAlignment(.center)
+                }
+
                 List(result.ranking) { entry in
                     HStack {
                         Label(entry.attribute.displayName, systemImage: entry.attribute.symbolName)
                         Spacer()
-                        Text(entry.points.formatted(.number.precision(.fractionLength(0...1))))
+                        Text(entry.share.formatted(.percent.precision(.fractionLength(0))))
                     }
                 }
                 .listStyle(.plain)

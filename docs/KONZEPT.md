@@ -39,9 +39,20 @@ Bewusst nicht geplant: Benutzerkonten, Online-Funktionen, Speicherung von Verlä
 | Licht      | idealistisch, ehrgeizig, gerecht        |
 | Dunkelheit | nachdenklich, unabhängig, geheimnisvoll |
 
-## Auswertung (Grundidee)
-Jede Antwort vergibt Punkte an ein oder mehrere Attribute.
-Das Attribut mit den meisten Punkten ist das Hauptattribut.
+## Auswertungsregeln
+- Jede Antwort vergibt Punkte an ein oder mehrere Attribute. Beim Schieberegler werden
+  die Punkte beider Enden anteilig nach der Position verteilt (5 Stufen).
+- Pro Attribut wird der Anteil an der erreichbaren Höchstpunktzahl berechnet.
+  Ein Test stellt sicher, dass alle Attribute dieselbe Höchstpunktzahl haben.
+- Hauptattribut: höchste Punktzahl. Bei Gleichstand gewinnt das Attribut, das öfter
+  erste Wahl einer Antwort war; danach entscheidet die feste Reihenfolge.
+- Nebenattribut: Platz 2.
+- Vierblättriges Grimoire: Abstand zwischen höchstem und niedrigstem Anteil höchstens 20 Prozentpunkte.
+- Fünfblättriges Grimoire: Hauptattribut erreicht mindestens 90 % seiner Höchstpunktzahl.
+- Sonst: dreiblättriges Grimoire.
+- Die Schwellen wurden per Simulation mit 20.000 Durchläufen gewählt: Bei zufälligen
+  Antworten erhalten ca. 7 % ein vierblättriges und praktisch niemand ein fünfblättriges
+  Grimoire; sehr konsequente Antworten führen häufig zum fünften Blatt.
 
 ## Gestaltung
 - Keine Bilder aus dem Anime (Urheberrecht), stattdessen SF Symbols, eigene Farben und Formen

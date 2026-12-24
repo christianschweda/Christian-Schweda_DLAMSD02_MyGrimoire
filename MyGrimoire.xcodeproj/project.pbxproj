@@ -31,6 +31,8 @@
 		AA579B2030DD542E00B94DF3 /* SliderQuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B1F30DD542E00B94DF3 /* SliderQuestionView.swift */; };
 		AA579B2230DD544100B94DF3 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2130DD544100B94DF3 /* ResultView.swift */; };
 		AA579B2430DD64A300B94DF3 /* AssessmentViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2330DD64A300B94DF3 /* AssessmentViewModelTests.swift */; };
+		AA579B2630DD669100B94DF3 /* CloverType.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2530DD669100B94DF3 /* CloverType.swift */; };
+		AA579B2830DD678100B94DF3 /* AssessmentScorerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2730DD678100B94DF3 /* AssessmentScorerTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -78,6 +80,8 @@
 		AA579B1F30DD542E00B94DF3 /* SliderQuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SliderQuestionView.swift; sourceTree = "<group>"; };
 		AA579B2130DD544100B94DF3 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
 		AA579B2330DD64A300B94DF3 /* AssessmentViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentViewModelTests.swift; sourceTree = "<group>"; };
+		AA579B2530DD669100B94DF3 /* CloverType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloverType.swift; sourceTree = "<group>"; };
+		AA579B2730DD678100B94DF3 /* AssessmentScorerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentScorerTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -153,6 +157,7 @@
 			children = (
 				AA579AE030DC220D00B94DF3 /* QuestionCatalogTests.swift */,
 				AA579B2330DD64A300B94DF3 /* AssessmentViewModelTests.swift */,
+				AA579B2730DD678100B94DF3 /* AssessmentScorerTests.swift */,
 			);
 			path = MyGrimoireTests;
 			sourceTree = "<group>";
@@ -192,6 +197,7 @@
 				AA579B0530DC284E00B94DF3 /* QuestionCatalog.swift */,
 				AA579B0D30DD531500B94DF3 /* Answer.swift */,
 				AA579B0F30DD533500B94DF3 /* AssessmentResult.swift */,
+				AA579B2530DD669100B94DF3 /* CloverType.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -365,6 +371,7 @@
 				AA579B2030DD542E00B94DF3 /* SliderQuestionView.swift in Sources */,
 				AA579B0030DC280100B94DF3 /* AttributeScore.swift in Sources */,
 				AA579B0E30DD531500B94DF3 /* Answer.swift in Sources */,
+				AA579B2630DD669100B94DF3 /* CloverType.swift in Sources */,
 				AA579B1430DD539000B94DF3 /* AssessmentViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -373,6 +380,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA579B2830DD678100B94DF3 /* AssessmentScorerTests.swift in Sources */,
 				AA579B2430DD64A300B94DF3 /* AssessmentViewModelTests.swift in Sources */,
 				AA579AE130DC220D00B94DF3 /* QuestionCatalogTests.swift in Sources */,
 			);
