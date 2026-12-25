@@ -46,4 +46,21 @@ enum MagicAttribute: String, Codable, CaseIterable, Identifiable {
         case .darkness: return "nachdenklich, unabhängig, geheimnisvoll"
         }
     }
+    /// Kurze Beschreibung für den Ergebnisbildschirm.
+    var summary: String {
+        switch self {
+        case .fire:
+            return "Du brennst für deine Ziele und reißt andere mit. Manchmal handelst du schneller, als du denkst, doch genau diese Energie macht dich stark."
+        case .water:
+            return "Du bleibst ruhig, wenn es stürmisch wird, und spürst, was andere brauchen. Du passt dich an, ohne dich selbst zu verlieren."
+        case .wind:
+            return "Du brauchst Freiheit und neue Eindrücke. Du bist spontan, neugierig und findest Wege, an die andere nicht denken."
+        case .earth:
+            return "Auf dich ist Verlass. Du arbeitest geduldig auf deine Ziele hin und gibst anderen Halt."
+        case .light:
+            return "Du hast klare Ideale und willst etwas bewegen. Gerechtigkeit ist dir wichtig, und du gehst mit gutem Beispiel voran."
+        case .darkness:
+            return "Du denkst gründlich nach, bevor du handelst, und gehst gern deinen eigenen Weg. Nicht alle verstehen dich sofort, doch wer dich kennt, schätzt deine Tiefe."
+        }
+    }
 }

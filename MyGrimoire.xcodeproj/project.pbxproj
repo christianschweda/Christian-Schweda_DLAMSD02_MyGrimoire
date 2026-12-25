@@ -33,6 +33,10 @@
 		AA579B2430DD64A300B94DF3 /* AssessmentViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2330DD64A300B94DF3 /* AssessmentViewModelTests.swift */; };
 		AA579B2630DD669100B94DF3 /* CloverType.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2530DD669100B94DF3 /* CloverType.swift */; };
 		AA579B2830DD678100B94DF3 /* AssessmentScorerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2730DD678100B94DF3 /* AssessmentScorerTests.swift */; };
+		AABFF02A30DD6A4000F3843F /* MagicAttribute+Style.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABFF02930DD6A4000F3843F /* MagicAttribute+Style.swift */; };
+		AABFF02C30DD6A5F00F3843F /* CloverEmblem.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABFF02B30DD6A5F00F3843F /* CloverEmblem.swift */; };
+		AABFF02E30DD6A7C00F3843F /* GrimoireView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABFF02D30DD6A7C00F3843F /* GrimoireView.swift */; };
+		AABFF03030DD6A9700F3843F /* AttributeChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABFF02F30DD6A9700F3843F /* AttributeChartView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -82,6 +86,11 @@
 		AA579B2330DD64A300B94DF3 /* AssessmentViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentViewModelTests.swift; sourceTree = "<group>"; };
 		AA579B2530DD669100B94DF3 /* CloverType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloverType.swift; sourceTree = "<group>"; };
 		AA579B2730DD678100B94DF3 /* AssessmentScorerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentScorerTests.swift; sourceTree = "<group>"; };
+		AABFF02930DD6A4000F3843F /* MagicAttribute+Style.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MagicAttribute+Style.swift"; sourceTree = "<group>"; };
+		AABFF02B30DD6A5F00F3843F /* CloverEmblem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloverEmblem.swift; sourceTree = "<group>"; };
+		AABFF02D30DD6A7C00F3843F /* GrimoireView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrimoireView.swift; sourceTree = "<group>"; };
+		AABFF02F30DD6A9700F3843F /* AttributeChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttributeChartView.swift; sourceTree = "<group>"; };
+		AABFF03130DD6B0500F3843F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -132,6 +141,7 @@
 		AA579ACE30DC220A00B94DF3 /* MyGrimoire */ = {
 			isa = PBXGroup;
 			children = (
+				AABFF03130DD6B0500F3843F /* Info.plist */,
 				AA579B0C30DD52FA00B94DF3 /* Views */,
 				AA579B0B30DD52E600B94DF3 /* ViewModels */,
 				AA579AFC30DC276800B94DF3 /* Models */,
@@ -220,6 +230,10 @@
 				AA579B1D30DD541A00B94DF3 /* SingleChoiceView.swift */,
 				AA579B1F30DD542E00B94DF3 /* SliderQuestionView.swift */,
 				AA579B2130DD544100B94DF3 /* ResultView.swift */,
+				AABFF02930DD6A4000F3843F /* MagicAttribute+Style.swift */,
+				AABFF02B30DD6A5F00F3843F /* CloverEmblem.swift */,
+				AABFF02D30DD6A7C00F3843F /* GrimoireView.swift */,
+				AABFF02F30DD6A9700F3843F /* AttributeChartView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -358,6 +372,8 @@
 				AA579B0830DC289100B94DF3 /* Bundle+Decode.swift in Sources */,
 				AA579B1230DD536600B94DF3 /* AssessmentScorer.swift in Sources */,
 				AA579B1A30DD53F000B94DF3 /* NameInputView.swift in Sources */,
+				AABFF02A30DD6A4000F3843F /* MagicAttribute+Style.swift in Sources */,
+				AABFF03030DD6A9700F3843F /* AttributeChartView.swift in Sources */,
 				AA579B0430DC282A00B94DF3 /* Question.swift in Sources */,
 				AA579B1030DD533500B94DF3 /* AssessmentResult.swift in Sources */,
 				AA579B1830DD53CF00B94DF3 /* IntroView.swift in Sources */,
@@ -368,11 +384,13 @@
 				AA579B2230DD544100B94DF3 /* ResultView.swift in Sources */,
 				AA579AD030DC220A00B94DF3 /* MyGrimoireApp.swift in Sources */,
 				AA579B1630DD53BA00B94DF3 /* RootView.swift in Sources */,
+				AABFF02C30DD6A5F00F3843F /* CloverEmblem.swift in Sources */,
 				AA579B2030DD542E00B94DF3 /* SliderQuestionView.swift in Sources */,
 				AA579B0030DC280100B94DF3 /* AttributeScore.swift in Sources */,
 				AA579B0E30DD531500B94DF3 /* Answer.swift in Sources */,
 				AA579B2630DD669100B94DF3 /* CloverType.swift in Sources */,
 				AA579B1430DD539000B94DF3 /* AssessmentViewModel.swift in Sources */,
+				AABFF02E30DD6A7C00F3843F /* GrimoireView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -536,6 +554,8 @@
 				DEVELOPMENT_TEAM = 98N43LL329;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyGrimoire/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Damit du dein Grimoire in deinen Fotos speichern kannst.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -566,6 +586,8 @@
 				DEVELOPMENT_TEAM = 98N43LL329;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyGrimoire/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Damit du dein Grimoire in deinen Fotos speichern kannst.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
