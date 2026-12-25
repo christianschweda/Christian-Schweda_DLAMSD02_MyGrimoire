@@ -20,6 +20,7 @@ struct QuestionScreen: View {
                     Text(question.text)
                         .font(.title2)
                         .bold()
+                        .fixedSize(horizontal: false, vertical: true)
 
                     switch question.type {
                     case .singleChoice:

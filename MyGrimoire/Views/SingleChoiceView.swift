@@ -12,10 +12,11 @@ struct SingleChoiceView: View {
                 Button {
                     viewModel.selectOption(option, for: question)
                 } label: {
-                    HStack {
+                    HStack(alignment: .top) {
                         Text(option.text)
                             .multilineTextAlignment(.leading)
-                        Spacer()
+                            .fixedSize(horizontal: false, vertical: true)
+                        Spacer(minLength: 12)
                         Image(systemName: isSelected ? "largecircle.fill.circle" : "circle")
                     }
                     .padding()
