@@ -49,7 +49,7 @@ struct SliderQuestionView: View {
             .foregroundColor(.secondary)
         }
         .padding()
-        .background(Color.gray.opacity(0.12))
+        .background(Theme.card)
         .cornerRadius(12)
     }
 }

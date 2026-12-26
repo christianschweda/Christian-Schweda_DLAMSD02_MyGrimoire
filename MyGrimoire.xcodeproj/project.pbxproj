@@ -33,6 +33,8 @@
 		AA579B2430DD64A300B94DF3 /* AssessmentViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2330DD64A300B94DF3 /* AssessmentViewModelTests.swift */; };
 		AA579B2630DD669100B94DF3 /* CloverType.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2530DD669100B94DF3 /* CloverType.swift */; };
 		AA579B2830DD678100B94DF3 /* AssessmentScorerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA579B2730DD678100B94DF3 /* AssessmentScorerTests.swift */; };
+		AA88037630DE9B3900D42D98 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA88037530DE9B3900D42D98 /* Theme.swift */; };
+		AA88037830DE9B5000D42D98 /* MagicButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA88037730DE9B5000D42D98 /* MagicButtonStyle.swift */; };
 		AABFF02A30DD6A4000F3843F /* MagicAttribute+Style.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABFF02930DD6A4000F3843F /* MagicAttribute+Style.swift */; };
 		AABFF02C30DD6A5F00F3843F /* CloverEmblem.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABFF02B30DD6A5F00F3843F /* CloverEmblem.swift */; };
 		AABFF02E30DD6A7C00F3843F /* GrimoireView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABFF02D30DD6A7C00F3843F /* GrimoireView.swift */; };
@@ -86,6 +88,8 @@
 		AA579B2330DD64A300B94DF3 /* AssessmentViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentViewModelTests.swift; sourceTree = "<group>"; };
 		AA579B2530DD669100B94DF3 /* CloverType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloverType.swift; sourceTree = "<group>"; };
 		AA579B2730DD678100B94DF3 /* AssessmentScorerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentScorerTests.swift; sourceTree = "<group>"; };
+		AA88037530DE9B3900D42D98 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		AA88037730DE9B5000D42D98 /* MagicButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagicButtonStyle.swift; sourceTree = "<group>"; };
 		AABFF02930DD6A4000F3843F /* MagicAttribute+Style.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MagicAttribute+Style.swift"; sourceTree = "<group>"; };
 		AABFF02B30DD6A5F00F3843F /* CloverEmblem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloverEmblem.swift; sourceTree = "<group>"; };
 		AABFF02D30DD6A7C00F3843F /* GrimoireView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrimoireView.swift; sourceTree = "<group>"; };
@@ -234,6 +238,8 @@
 				AABFF02B30DD6A5F00F3843F /* CloverEmblem.swift */,
 				AABFF02D30DD6A7C00F3843F /* GrimoireView.swift */,
 				AABFF02F30DD6A9700F3843F /* AttributeChartView.swift */,
+				AA88037530DE9B3900D42D98 /* Theme.swift */,
+				AA88037730DE9B5000D42D98 /* MagicButtonStyle.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -372,6 +378,7 @@
 				AA579B0830DC289100B94DF3 /* Bundle+Decode.swift in Sources */,
 				AA579B1230DD536600B94DF3 /* AssessmentScorer.swift in Sources */,
 				AA579B1A30DD53F000B94DF3 /* NameInputView.swift in Sources */,
+				AA88037630DE9B3900D42D98 /* Theme.swift in Sources */,
 				AABFF02A30DD6A4000F3843F /* MagicAttribute+Style.swift in Sources */,
 				AABFF03030DD6A9700F3843F /* AttributeChartView.swift in Sources */,
 				AA579B0430DC282A00B94DF3 /* Question.swift in Sources */,
@@ -391,6 +398,7 @@
 				AA579B2630DD669100B94DF3 /* CloverType.swift in Sources */,
 				AA579B1430DD539000B94DF3 /* AssessmentViewModel.swift in Sources */,
 				AABFF02E30DD6A7C00F3843F /* GrimoireView.swift in Sources */,
+				AA88037830DE9B5000D42D98 /* MagicButtonStyle.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -558,7 +566,6 @@
 				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Damit du dein Grimoire in deinen Fotos speichern kannst.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
@@ -590,7 +597,6 @@
 				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Damit du dein Grimoire in deinen Fotos speichern kannst.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;

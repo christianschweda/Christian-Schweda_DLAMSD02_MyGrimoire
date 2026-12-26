@@ -18,12 +18,18 @@ struct SingleChoiceView: View {
                             .fixedSize(horizontal: false, vertical: true)
                         Spacer(minLength: 12)
                         Image(systemName: isSelected ? "largecircle.fill.circle" : "circle")
+                            .foregroundColor(isSelected ? .accentColor : .secondary)
                     }
                     .padding()
-                    .background(isSelected ? Color.accentColor.opacity(0.2) : Color.gray.opacity(0.12))
+                    .background(isSelected ? Theme.cardSelected : Theme.card)
                     .cornerRadius(12)
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 12)
+                            .stroke(isSelected ? Color.accentColor : Color.clear, lineWidth: 2)
+                    )
                 }
                 .buttonStyle(.plain)
+                .accessibilityAddTraits(isSelected ? .isSelected : [])
             }
         }
     }

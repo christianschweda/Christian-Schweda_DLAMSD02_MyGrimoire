@@ -66,7 +66,7 @@ struct ResultView: View {
         }
         .padding()
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color.gray.opacity(0.12))
+        .background(Theme.card)
         .cornerRadius(12)
     }
 
@@ -87,7 +87,7 @@ struct ResultView: View {
                           preview: SharePreview("Mein Grimoire", image: shareImage)) {
                     Label("Grimoire teilen", systemImage: "square.and.arrow.up")
                 }
-                .buttonStyle(.borderedProminent)
+                .buttonStyle(MagicButtonStyle())
             }
 
             Button("Neue Zeremonie") {
@@ -119,7 +119,7 @@ struct ResultView: View {
                                    attribute: result.mainAttribute,
                                    cloverType: result.cloverType)
             .padding(40)
-            .background(Color.white)
+            .background(Theme.background)
 
         let renderer = ImageRenderer(content: content)
         renderer.scale = 3

@@ -39,8 +39,7 @@ struct NameInputView: View {
             Button("Weiter") {
                 viewModel.confirmName()
             }
-            .buttonStyle(.borderedProminent)
-            .controlSize(.large)
+            .buttonStyle(MagicButtonStyle())
             .disabled(!viewModel.canConfirmName)
         }
         .padding()

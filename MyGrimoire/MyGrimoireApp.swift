@@ -8,6 +8,7 @@ struct MyGrimoireApp: App {
         WindowGroup {
             RootView()
                 .environmentObject(viewModel)
+                .preferredColorScheme(.dark)
         }
     }
 }

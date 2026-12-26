@@ -35,10 +35,9 @@ struct QuestionScreen: View {
             Button(viewModel.isLastQuestion ? "Grimoire erhalten" : "Weiter") {
                 viewModel.goToNextQuestion()
             }
-            .buttonStyle(.borderedProminent)
-            .controlSize(.large)
-            .frame(maxWidth: .infinity)
+            .buttonStyle(MagicButtonStyle())
             .disabled(!viewModel.canContinue)
+
         }
         .padding()
         .confirmationDialog("Zeremonie abbrechen?",
